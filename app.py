@@ -10,7 +10,7 @@ def calculate_total(prices):
 def apply_coupon(total, code):
     if code == "save10":
         return round(total * 0.9, 2)
-       return total
+    return total
        
        
        @app.route("/")
@@ -20,4 +20,3 @@ def apply_coupon(total, code):
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
-    
