@@ -3,15 +3,15 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-def calculate_total(prices):
+ def calculate_total(prices):
     return sum(prices)
 
-def apply_coupon(total, code):
+ def apply_coupon(total, code):
     if code == "SAVE10":
         return round(total * 0.9, 2)
     return total
 
-@app.route("/")
+ @app.route("/")
 def home():
     return jsonify(message="Welcome to ShopKart")
 
