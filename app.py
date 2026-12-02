@@ -7,7 +7,14 @@ def calculate_total(prices):
     return sum(prices)
 
 
-def home():
+def apply_coupon(total, code):
+    if code == "save10":
+        return round(total * 0.9, 2)
+       return total
+       
+       
+       @app.route("/")
+        def home():
     return jsonify(message="Welcome to ShopKart")
 
 
